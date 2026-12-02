@@ -2,7 +2,7 @@
 
 Name:		nmis
 Version:	2.00
-Release:	8
+Release:	9
 Summary:	Network Management Information System
 License:	GPL
 Group:		Networking/WWW
