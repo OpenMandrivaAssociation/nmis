@@ -19,8 +19,8 @@ Management Functional Areas, those being, Performance, Configuration, Fault.
 
 %prep
 %setup -q -n %{name}-%{up_version}
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 
 %build
 
